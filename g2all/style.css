@@ -4,7 +4,7 @@ html {
     background-color: #080809;
     background-image: url("img.jpg") !important;
     background-position: center center !important;
-    background-size: cover !important;
+     background-size: 100% 100% !important;
     background-repeat: no-repeat !important;
     color: #ffffff;
     text-align: center;
