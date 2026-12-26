@@ -89,6 +89,3 @@ a {
 .btn-multi:hover {
     background-color: #daa520;
 }
-html, body, html::before {
-    background-image: none !important;
-}
